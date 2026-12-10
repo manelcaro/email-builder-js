@@ -10,10 +10,10 @@ import { BaseZodDictionary, BlockConfiguration, DocumentBlocksDictionary } from 
 export default function buildBlockConfigurationSchema<T extends BaseZodDictionary>(
   blocks: DocumentBlocksDictionary<T>
 ) {
-  const blockObjects = Object.keys(blocks).map((type: keyof T) =>
+  const blockObjects = Object.keys(blocks).map((type) =>
     z.object({
       type: z.literal(type),
-      data: blocks[type].schema,
+      data: blocks[type as keyof T].schema,
     })
   );
 
