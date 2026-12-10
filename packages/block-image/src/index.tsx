@@ -59,7 +59,7 @@ export function Image({ style, props }: ImageProps) {
     <img
       alt={props?.alt ?? ''}
       src={props?.url ?? ''}
-      width={width}
+      width={width ?? '100%'}
       height={height}
       style={{
         width,
