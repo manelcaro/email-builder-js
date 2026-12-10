@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 
-import { renderToStaticMarkup } from '@usewaypoint/email-builder';
+import { renderToStaticMarkup } from '@manelcaro/email-builder-js';
 
 import { useDocument } from '../../documents/editor/EditorContext';
 

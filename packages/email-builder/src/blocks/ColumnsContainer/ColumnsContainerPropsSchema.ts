@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { ColumnsContainerPropsSchema as BaseColumnsContainerPropsSchema } from '@usewaypoint/block-columns-container';
+import { ColumnsContainerPropsSchema as BaseColumnsContainerPropsSchema } from '../../../../block-columns-container/src/index';
 
 const baseProps = BaseColumnsContainerPropsSchema.shape.props.unwrap().unwrap();
 

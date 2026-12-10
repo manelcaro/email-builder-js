@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Container as BaseContainer } from '@usewaypoint/block-container';
+import { Container as BaseContainer } from '../../../../block-container/src/index';
 
 import { ReaderBlock } from '../../Reader/core';
 

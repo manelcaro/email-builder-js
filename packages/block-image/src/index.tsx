@@ -1,7 +1,7 @@
 import React, { CSSProperties } from 'react';
 import { z } from 'zod';
 
-import { safeHref } from '@usewaypoint/document-core';
+import { safeHref } from '../../document-core/src/index';
 
 const PADDING_SCHEMA = z
   .object({
