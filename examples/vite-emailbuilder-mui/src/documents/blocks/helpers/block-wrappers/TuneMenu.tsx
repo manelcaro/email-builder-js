@@ -36,7 +36,7 @@ function findParentBlockId(blockId: string, document: TEditorConfiguration) {
         }
         break;
       case 'ColumnsContainer':
-        if (block.data.props?.columns?.some((col) => col.childrenIds?.includes(blockId))) {
+        if (block.data.props?.columns?.some((col: { childrenIds: string[] }) => col.childrenIds?.includes(blockId))) {
           return id;
         }
         break;
@@ -140,7 +140,7 @@ export default function TuneMenu({ blockId }: Props) {
               style: block.data.style,
               props: {
                 ...block.data.props,
-                columns: block.data.props?.columns?.map((c) => ({
+                columns: block.data.props?.columns?.map((c: { childrenIds: string[] }) => ({
                   childrenIds: filterChildrenIds(c.childrenIds),
                 })),
               },
@@ -210,7 +210,7 @@ export default function TuneMenu({ blockId }: Props) {
               style: block.data.style,
               props: {
                 ...block.data.props,
-                columns: block.data.props?.columns?.map((c) => ({
+                columns: block.data.props?.columns?.map((c: { childrenIds: string[] }) => ({
                   childrenIds: moveChildrenIds(c.childrenIds),
                 })),
               },
