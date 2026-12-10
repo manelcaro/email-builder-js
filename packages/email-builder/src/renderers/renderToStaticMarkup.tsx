@@ -11,7 +11,7 @@ export default function renderToStaticMarkup(document: TReaderDocument, { rootBl
     '<!DOCTYPE html>' +
     baseRenderToStaticMarkup(
       <html>
-        <body>
+        <body style={{ margin: 0, boxSizing: 'border-box' }}>
           <Reader document={document} rootBlockId={rootBlockId} />
         </body>
       </html>

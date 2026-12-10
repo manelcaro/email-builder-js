@@ -21,6 +21,8 @@ describe('renderToStaticMarkup', () => {
       },
       { rootBlockId: 'root' }
     );
-    expect(result).toEqual('<!DOCTYPE html><html><body><div></div></body></html>');
+    expect(result).toEqual(
+      '<!DOCTYPE html><html><body style="margin:0;box-sizing:border-box"><div></div></body></html>'
+    );
   });
 });
