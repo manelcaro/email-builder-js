@@ -3,10 +3,8 @@
 exports[`block-button renders with default values 1`] = `
 <DocumentFragment>
   <div>
-    <a
-      href=""
+    <span
       style="color: rgb(255, 255, 255); font-size: 16px; font-weight: bold; background-color: rgb(153, 153, 153); border-radius: 4px; display: inline-block; padding: 12px 20px; text-decoration: none;"
-      target="_blank"
     >
       <span>
         <!--[if mso]&gt;&lt;i style="letter-spacing: 20px;mso-font-width:-100%;mso-text-raise:30" hidden&gt;&nbsp;&lt;/i&gt;&lt;![endif]-->
@@ -15,7 +13,7 @@ exports[`block-button renders with default values 1`] = `
       <span>
         <!--[if mso]&gt;&lt;i style="letter-spacing: 20px;mso-font-width:-100%" hidden&gt;&nbsp;&lt;/i&gt;&lt;![endif]-->
       </span>
-    </a>
+    </span>
   </div>
 </DocumentFragment>
 `;

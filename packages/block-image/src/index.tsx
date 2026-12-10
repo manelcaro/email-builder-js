@@ -1,6 +1,8 @@
 import React, { CSSProperties } from 'react';
 import { z } from 'zod';
 
+import { safeHref } from '@usewaypoint/document-core';
+
 const PADDING_SCHEMA = z
   .object({
     top: z.number(),
@@ -49,7 +51,7 @@ export function Image({ style, props }: ImageProps) {
     textAlign: style?.textAlign ?? undefined,
   };
 
-  const linkHref = props?.linkHref ?? null;
+  const linkHref = safeHref(props?.linkHref ?? null);
   const width = props?.width ?? undefined;
   const height = props?.height ?? undefined;
 
