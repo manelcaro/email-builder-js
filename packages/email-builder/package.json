@@ -23,7 +23,7 @@
   "peerDependencies": {
     "react": "^16 || ^17 || ^18",
     "react-dom": "^16 || ^17 || ^18",
-    "zod": "^1 || ^2 || ^3"
+    "zod": "^4"
   },
   "dependencies": {
     "@usewaypoint/block-avatar": "^0.0.3",
